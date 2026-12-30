@@ -174,7 +174,7 @@ Vivarium-Arch/
 | :--- | :--- | :--- |
 | **Saarth (Sage)** | [@hardev-sage](https://github.com) | **Creator & Project Originator** — System Architecture, Core Design & Development |
 | **Ashutosh Sharma** | [@Zcode-ing](https://github.com) | **Core Developer** — Rust / TypeScript Application & System Engineering |
-| **Jasroop Kalsi ** | [@Jasroop-Kalsi](https://github.com) | **Core Developer & QA Lead** — Hardware/Potato Testing, Benchmarking & Development |
+| **Jasroop Kalsi** | [@Jasroop-Kalsi](https://github.com) | **Core Developer & QA Lead** — Hardware/Potato Testing, Benchmarking & Development |
 
 ---
 
