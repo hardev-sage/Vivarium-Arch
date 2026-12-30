@@ -172,9 +172,9 @@ Vivarium-Arch/
 
 | Team Member | GitHub | Role & Responsibilities |
 | :--- | :--- | :--- |
-| **Saarth (Hardev Sage)** | [@hardev-sage](https://github.com) | **Creator & Project Originator** — System Architecture, Core Design & Development |
+| **Saarth (Sage)** | [@hardev-sage](https://github.com) | **Creator & Project Originator** — System Architecture, Core Design & Development |
 | **Ashutosh Sharma** | [@Zcode-ing](https://github.com) | **Core Developer** — Rust / TypeScript Application & System Engineering |
-| **Jasroop Kalsi (Jassi)** | [@Jasroop-Kalsi](https://github.com) | **Core Developer & QA Lead** — Hardware/Potato Testing, Benchmarking & Development |
+| **Jasroop Kalsi ** | [@Jasroop-Kalsi](https://github.com) | **Core Developer & QA Lead** — Hardware/Potato Testing, Benchmarking & Development |
 
 ---
 
